@@ -6,6 +6,8 @@ A multilingual web-based complaint management system for educational institution
 ![MySQL](https://img.shields.io/badge/MySQL-5.7+-4479A1?logo=mysql)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-3.x-563D7C?logo=bootstrap)
 
+![Front page](images/screenshot-front.png)
+
 ## Features
 
 - **Multi-language support** — English, Polish (Polski), Ukrainian (Українська)
@@ -82,7 +84,7 @@ $db     = 'sfs';
 |---------|----------|----------|
 | Admin   | admin    | admin    |
 | Admin   | adder    | admin    |
-| Student | HCSF/17/00050 | 1234567 |
+| Student | 035891  | 1234567 |
 | Staff   | CS/L2/212 | john |
 
 ## URLs

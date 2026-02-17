@@ -68,7 +68,7 @@ INSERT INTO `complaint_log` (`c_id`, `student_id`, `c_title`, `c_type`, `c_body`
 (2, 'H/14/21/2121', 'Ayemi', 'Departmental', 'jkuguiglilig', 'closed', 'blahblahblah', 'staff', 'Monday/16/07/2018', '06:09pm'),
 (3, 'H/CS/17/0453', 'Bitter side', 'Departmental', 'Please wake me when am done', 'closed', 'sasa', 'staff', 'Thursday/02/08/2018', '01:16pm'),
 (4, 'H/CS/17/0453', 'help', 'Departmental', 'i need help about my result ', 'closed', 'tell us more about the complain', 'administator', 'Saturday/29/06/2019', '04:53pm'),
-(5, 'HCSF/17/00050', 'result', 'Departmental', 'my result is been delayed ', 'open', 'awaiting reply', 'administator', 'Monday/01/07/2019', '10:24am');
+(5, '035891', 'result', 'Departmental', 'my result is been delayed ', 'open', 'awaiting reply', 'administator', 'Monday/01/07/2019', '10:24am');
 
 -- --------------------------------------------------------
 
@@ -161,7 +161,7 @@ CREATE TABLE `student` (
 --
 
 INSERT INTO `student` (`student_id`, `name`, `dept`, `pass`) VALUES
-('HCSF/17/00050', 'Somide Bukola', 'Computer Science', '1234567'),
+('035891', 'Somide Bukola', 'Computer Science', '1234567'),
 ('HCSF/17/00038', 'Adekunle Abidemi', 'Computer Science', '1234567'),
 ('HCSF/17/00025', 'Ogunkanbi damilola', 'Computer Science', '1234567'),
 ('HCSF/17/00044', 'Adesanya Oluwatosin', 'Computer Science', '1234567'),

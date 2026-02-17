@@ -1,0 +1,16 @@
+# Livezilla (removed - was non-functional)
+livezilla/
+
+# Environment & config
+.env
+db/conn.local.php
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

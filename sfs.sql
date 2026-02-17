@@ -149,7 +149,7 @@ CREATE TABLE IF NOT EXISTS `student` (
 --
 
 INSERT INTO `student` (`student_id`, `name`, `dept`, `pass`) VALUES
-('HCSF/17/00050', 'Somide ', 'Computer Science', '1234567'),
+('035891', 'Somide ', 'Computer Science', '1234567'),
 ('HCSF/17/0050', 'testing', 'Computer Science', '1234567');
 
 -- --------------------------------------------------------

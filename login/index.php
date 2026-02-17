@@ -267,6 +267,3 @@ $t = $translations[$current_lang];
 <!-- //Body -->
 
 </html>
-<!-- livezilla.net PLACE SOMEWHERE IN BODY -->
-<script type="text/javascript" id="20803717bf274c582f30f80916c596d3" src="http://localhost/sfs/livezilla/script.php?id=20803717bf274c582f30f80916c596d3" defer></script>
-<!-- livezilla.net PLACE SOMEWHERE IN BODY -->
