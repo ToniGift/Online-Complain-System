@@ -56,7 +56,7 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
 	</form>
   </div>
    <div class="copy_layout login">
-      <p>Copyright &copy; 2018 Modern. All Rights Reserved | Design by Haywhyz</a> </p>
+      <p>Copyright &copy; 2025 Modern. All Rights Reserved | Design by ToniDev</a> </p>
    </div>
 </body>
 </html>

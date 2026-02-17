@@ -290,7 +290,7 @@ body {
 
 .content-top-agile {
     padding: 1em;
-    background: #2C893C;
+    background: #0294FE;
     border-radius: 20px;
 }
 
@@ -381,7 +381,7 @@ ul.list-login {
 }
 
 .wthree-field input[type="submit"] {
-    background: #2C893C;
+    background: #0294FE;
     width: 100%;
     border: none;
     color: #fff;
@@ -400,7 +400,7 @@ ul.list-login {
 }
 
 .wthree-field input[type="submit"]:hover {
-    background: #005609;
+    background: #0294FE;
     color: #fff;
     letter-spacing: 2px;
 }

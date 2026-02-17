@@ -1,0 +1,67 @@
+/* Language Switcher CSS */
+.language-switcher {
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 15px;
+}
+
+.language-link {
+    display: inline-block;
+    text-decoration: none;
+    margin-right: 8px;
+    padding: 5px 8px;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+    vertical-align: middle;
+}
+
+.language-link:hover {
+    background-color: #e9ecef;
+    border-color: #ddd;
+    text-decoration: none;
+}
+
+.language-link.active {
+    background-color: #007bff;
+    color: white;
+}
+
+.language-link.active span {
+    color: white !important;
+}
+
+.flag-image {
+    width: 20px;
+    height: 15px;
+    object-fit: cover;
+    border-radius: 2px;
+    margin-right: 5px;
+    vertical-align: middle;
+    border: 1px solid #ccc;
+}
+
+.lang-code {
+    font-size: 12px;
+    color: #333;
+    vertical-align: middle;
+}
+
+.language-link.active .lang-code {
+    color: white;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .language-switcher {
+        display: block;
+        margin-bottom: 10px;
+        margin-right: 0 !important;
+        text-align: center;
+    }
+    
+    .w3ls-social-icons {
+        display: block !important;
+        text-align: center;
+    }
+}

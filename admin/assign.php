@@ -86,7 +86,7 @@ include 'header.php';
                 }
                 ?>
             <label>Complaint ID</label>
-            <input type="text" name='c_id' class='form-control1' name="" readonly="true" value=<?php echo 'COMP00'.$_GET['id']?> >
+            <input type="text" name='c_id' class='form-control1' name="" readonly="true" value=<?php echo 'WSGP00'.$_GET['id']?> >
           </div>
           <div class="input-group">
             <label>Select Staff To Assign</label>

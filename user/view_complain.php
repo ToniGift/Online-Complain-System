@@ -4,7 +4,7 @@ session_start();
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<title>Complaint System</title>
+<title>View Complaint System</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <meta name="keywords" content="Merit Responsive web template, Bootstrap Web Templates, Flat Web Templates, Android Compatible web template, 
@@ -61,8 +61,9 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
    <div class="w3l_header_left">
 				<ul>
 					
-					<li><i class="fa fa-phone" aria-hidden="true"></i> +48-573884647</li>
-					<li><i class="fa fa-envelope-o" aria-hidden="true"></i> <a href="mailto:info@example.com">info@wsg.byd.pl</a></li>
+					<img src="../images/logowsg.png" alt="Description of image">
+					<!-- <li><i class="fa fa-phone" aria-hidden="true"></i> +48-573884647</li>
+					<li><i class="fa fa-envelope-o" aria-hidden="true"></i> <a href="mailto:info@example.com">info@wsg.byd.pl</a></li> -->
 				</ul>
 			</div>
 			<div class="w3l_header_right">
@@ -75,7 +76,7 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
 			</div>
 			<div class="clearfix"> </div>
 		</div>
-   <div class="agileits_w3layouts_banner_nav" style="background-color: #cca !important;">
+   <div class="agileits_w3layouts_banner_nav">
 			<nav class="navbar navbar-default">
 				<div class="navbar-header navbar-left">
 					<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
@@ -84,12 +85,13 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
 						<span class="icon-bar"></span>
 						<span class="icon-bar"></span>
 					</button>
-				<h1><a class="navbar-brand" href="index.php"><i class="fa fa-graduation-cap" aria-hidden="true"></i><span>Complaint System</span></a></h1>
+				<h1><a class="navbar-brand" href="index.php"><i class="fa fa-graduation-cap" aria-hidden="true"></i><span>Online Complaint System</span></a></h1>
 
 				</div>
 				 <ul class="agile_forms">
 					<li><a class="active" href="" data-toggle="modal" data-target=""><i class="fa fa-user" aria-hidden="true"></i> <?php echo $_SESSION['student_id']?></a> </li>
-					<li><a class="active" href="logout.php" data-toggle="modal" data-target=""><i class="fa fa-sign-in" aria-hidden="true"></i>Logout</a> </li>
+					<!-- <li><a class="active" href="logout.php" data-toggle="modal" data-target=""><i class="fa fa-sign-in" aria-hidden="true"></i>Logout</a> </li> -->
+					<a href="logout.php" class="active"><button>logout</button></a>
 				</ul>
 				<!-- Collect the nav links, forms, and other content for toggling -->
 				<div class="collapse navbar-collapse navbar-right" id="bs-example-navbar-collapse-1">
@@ -101,7 +103,7 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
 
 				</div>
 			</nav>	
-			
+</div>
 	<div class="clearfix"> </div> 
 	<link rel="stylesheet" type="text/css" href="../datatable/datatable.min.css">
 	<script type="text/javascript" src="../datatable/datatables.min.js"></script>
@@ -114,10 +116,10 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
 		<form action="" method="post">
 			<style type="text/css">
 				table{
-					border-color: #1ed88b !important;
+					border-color: #00A0E3 !important;
 				}
 				tr:nth-child(even){
-					background-color: #1ed88b;
+					background-color: #00A0E3;
 				}
 			</style>
 			<table class="table table-bordered" id='table'>
@@ -150,7 +152,7 @@ Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony
 								$b='true';
 							}
 							echo '<tr>
-						<td>'.'#FPICOMP00'.$row["c_id"].'</td>
+						<td>'.'#WSGCOMP00'.$row["c_id"].'</td>
 						<td>'.$row["c_title"].'</td>
 						<td>'.$row["c_type"].'</td>
 						<td>'.$row["status"].'</td>

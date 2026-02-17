@@ -64,7 +64,7 @@ include 'header.php';
               while($row=$result->fetch_assoc()){
                
                 echo "<tr>
-                <td>".'COMP00'.$row['c_id']."</td>
+                <td>".'WSGP00'.$row['c_id']."</td>
                 <td>".$row['c_title']."</td>
                 <td>".$row['status']."</td>
                 <td>".$row['assigned_staff']."</td>";

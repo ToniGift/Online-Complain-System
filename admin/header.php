@@ -90,6 +90,18 @@
                             </ul>
                             <!-- /.nav-second-level -->
                         </li>
+                       <li>
+                            <a href="#"><i class="fa fa-user nav_icon"></i> Guest Tab<span class="fa arrow"></span></a>
+                            <ul class="nav nav-second-level">
+                                <!-- <li>
+                                    <a href="add_student.php"><i class="fa fa-book nav_icon"></i> Add/View Student</a>
+                                </li> -->
+                                <li>
+                                    <a href="guest.php"><i class="fa fa-copy nav_icon"></i> View Guest Complaints</a>
+                                </li>
+                            </ul>
+                            <!-- /.nav-second-level -->
+                        </li>
                     
                        
                     </ul>

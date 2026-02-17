@@ -53,7 +53,7 @@ include 'header.php';
             <input type="text" class='form-control1' name="sname">
             </div>
             <div class="input-group">
-            <label>Matric Number</label>
+            <label>Student Number</label>
             <input type="text" class='form-control1' name="snumber">
             </div>
             <div class="input-group">
